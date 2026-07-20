@@ -12,7 +12,9 @@
 #include <libgen.h>
 #include <unistd.h>
 
+#ifdef __linux__
 #include <linux/limits.h>
+#endif
 
 #include <sys/file.h>
 #include <sys/stat.h>

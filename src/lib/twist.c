@@ -2,7 +2,6 @@
 
 #include <config.h>
 
-#include <alloca.h>
 #include <ctype.h>
 #include <stdint.h>
 #include <stdarg.h>
